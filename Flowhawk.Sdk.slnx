@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Flowhawk.Sdk/Flowhawk.Sdk.csproj" />
+  <Project Path="tests/Flowhawk.Sdk.Tests/Flowhawk.Sdk.Tests.csproj" />
+</Solution>
